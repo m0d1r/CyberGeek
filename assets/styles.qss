@@ -1,0 +1,338 @@
+/* CyberGeek — Cyberpunk: Edgerunners Theme */
+
+QMainWindow, QDialog {
+    background-color: #0D0E12;
+    color: #E6EAF2;
+    font-family: "Segoe UI", "Consolas", sans-serif;
+    font-size: 13px;
+}
+
+QWidget {
+    color: #E6EAF2;
+}
+
+/* Menu Bar & Menus */
+QMenuBar {
+    background-color: #12141C;
+    color: #E6EAF2;
+    border-bottom: 2px solid #FCEE0A;
+    padding: 3px 6px;
+}
+
+QMenuBar::item {
+    background-color: transparent;
+    padding: 5px 12px;
+    border-radius: 2px;
+}
+
+QMenuBar::item:selected {
+    background-color: #FCEE0A;
+    color: #0D0E12;
+    font-weight: bold;
+}
+
+QMenu {
+    background-color: #151821;
+    color: #E6EAF2;
+    border: 1px solid #00F0FF;
+    padding: 4px;
+}
+
+QMenu::item {
+    padding: 6px 24px 6px 14px;
+}
+
+QMenu::item:selected {
+    background-color: #23293A;
+    color: #39FF14;
+}
+
+QMenu::separator {
+    height: 1px;
+    background-color: #2A3142;
+    margin: 4px 8px;
+}
+
+/* Header & Cards */
+QFrame#headerFrame {
+    background-color: #141720;
+    border: 1px solid #262C3D;
+    border-left: 4px solid #FCEE0A;
+    border-radius: 3px;
+}
+
+QFrame#previewFrame, QFrame#infoFrame, QFrame#statsFrame {
+    background-color: #141720;
+    border: 1px solid #262C3D;
+    border-radius: 3px;
+}
+
+QLabel#titleLabel, QLabel#dialogTitleLabel {
+    color: #FCEE0A;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 1px;
+}
+
+QLabel#subtitleLabel {
+    color: #00F0FF;
+    font-size: 11px;
+    font-weight: bold;
+    letter-spacing: 1.5px;
+}
+
+QLabel#quickStatsLabel {
+    color: #39FF14;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+QLabel#previewTitleLabel, QLabel#gameTitleLabel {
+    color: #FCEE0A;
+    font-size: 15px;
+    font-weight: bold;
+}
+
+QLabel#previewMetaLabel, QLabel#gameMetaLabel {
+    color: #B4BDD0;
+    font-size: 12px;
+}
+
+QLabel#previewRatingLabel, QLabel#gameStatsLabel {
+    color: #39FF14;
+    font-size: 13px;
+    font-weight: bold;
+}
+
+QLabel#previewNotesCountLabel {
+    color: #00F0FF;
+    font-size: 12px;
+}
+
+QLabel#coverWidget {
+    background-color: #0B0C10;
+    border: 2px solid #2A3142;
+    border-radius: 3px;
+    padding: 4px;
+}
+
+QLabel#coverWidget[hovered="true"] {
+    border: 2px solid #00F0FF;
+}
+
+/* GroupBox */
+QGroupBox {
+    background-color: #141720;
+    border: 1px solid #2A3142;
+    border-radius: 3px;
+    margin-top: 12px;
+    padding: 10px 8px 8px 8px;
+    font-weight: bold;
+    color: #00F0FF;
+}
+
+QGroupBox::title {
+    subcontrol-origin: margin;
+    subcontrol-position: top left;
+    left: 10px;
+    padding: 0 6px;
+    color: #00F0FF;
+}
+
+/* Inputs */
+QLineEdit, QComboBox, QSpinBox, QDoubleSpinBox, QTextEdit {
+    background-color: #1B1F2B;
+    color: #F1F4FA;
+    border: 1px solid #30384D;
+    border-radius: 2px;
+    padding: 5px 8px;
+    selection-background-color: #39FF14;
+    selection-color: #0D0E12;
+}
+
+QLineEdit:focus, QComboBox:focus, QSpinBox:focus, QDoubleSpinBox:focus, QTextEdit:focus {
+    border: 1px solid #39FF14;
+    background-color: #202534;
+}
+
+QComboBox::drop-down {
+    border: none;
+    width: 24px;
+}
+
+QComboBox QAbstractItemView {
+    background-color: #1B1F2B;
+    color: #F1F4FA;
+    border: 1px solid #00F0FF;
+    selection-background-color: #283044;
+    selection-color: #39FF14;
+}
+
+/* Buttons */
+QPushButton {
+    background-color: #1E2332;
+    color: #E6EAF2;
+    border: 1px solid #00F0FF;
+    border-radius: 2px;
+    padding: 6px 14px;
+    font-weight: bold;
+}
+
+QPushButton:hover {
+    background-color: #262E42;
+    color: #00F0FF;
+    border: 1px solid #39FF14;
+}
+
+QPushButton:pressed {
+    background-color: #12151E;
+}
+
+QPushButton:disabled {
+    background-color: #161922;
+    color: #5C657A;
+    border: 1px solid #2A3040;
+}
+
+QPushButton#primaryButton {
+    background-color: #FCEE0A;
+    color: #0D0E12;
+    border: 1px solid #FCEE0A;
+}
+
+QPushButton#primaryButton:hover {
+    background-color: #39FF14;
+    color: #0D0E12;
+    border: 1px solid #39FF14;
+}
+
+QPushButton#accentButton {
+    background-color: #13252C;
+    color: #00F0FF;
+    border: 1px solid #00F0FF;
+}
+
+QPushButton#accentButton:hover {
+    background-color: #00F0FF;
+    color: #0D0E12;
+}
+
+QPushButton#dangerButton {
+    background-color: #2A1420;
+    color: #FF2A6D;
+    border: 1px solid #FF2A6D;
+}
+
+QPushButton#dangerButton:hover {
+    background-color: #FF2A6D;
+    color: #0D0E12;
+}
+
+/* Table */
+QTableWidget {
+    background-color: #11131B;
+    alternate-background-color: #161A24;
+    color: #E6EAF2;
+    gridline-color: #222838;
+    border: 1px solid #2A3142;
+    selection-background-color: #213038;
+    selection-color: #39FF14;
+    outline: 0;
+}
+
+QTableWidget::item {
+    padding: 6px 8px;
+}
+
+QTableWidget::item:selected {
+    background-color: #1D2D36;
+    color: #39FF14;
+}
+
+QHeaderView::section {
+    background-color: #181C27;
+    color: #FCEE0A;
+    border: none;
+    border-right: 1px solid #2A3142;
+    border-bottom: 2px solid #00F0FF;
+    padding: 7px 8px;
+    font-weight: bold;
+}
+
+/* ListWidget (Notes / Logs) */
+QListWidget {
+    background-color: #11131B;
+    color: #E6EAF2;
+    border: 1px solid #2A3142;
+    outline: 0;
+    padding: 4px;
+}
+
+QListWidget::item {
+    background-color: #171B26;
+    border: 1px solid #262E40;
+    border-left: 3px solid #39FF14;
+    border-radius: 2px;
+    padding: 8px;
+    margin-bottom: 6px;
+}
+
+QListWidget::item:selected {
+    background-color: #1E2C36;
+    border: 1px solid #00F0FF;
+    border-left: 3px solid #FCEE0A;
+    color: #FFFFFF;
+}
+
+/* ProgressBar */
+QProgressBar {
+    background-color: #1B1F2B;
+    border: 1px solid #30384D;
+    border-radius: 2px;
+    text-align: center;
+    color: #0D0E12;
+    font-weight: bold;
+    min-height: 18px;
+}
+
+QProgressBar::chunk {
+    background-color: #39FF14;
+}
+
+/* StatusBar */
+QStatusBar {
+    background-color: #12141C;
+    color: #00F0FF;
+    border-top: 1px solid #2A3142;
+}
+
+/* Splitter */
+QSplitter::handle {
+    background-color: #2A3142;
+    width: 3px;
+}
+
+QSplitter::handle:hover {
+    background-color: #00F0FF;
+}
+
+/* ScrollBars */
+QScrollBar:vertical {
+    background: #12141C;
+    width: 10px;
+    margin: 0;
+}
+
+QScrollBar::handle:vertical {
+    background: #30384D;
+    min-height: 24px;
+    border-radius: 2px;
+}
+
+QScrollBar::handle:vertical:hover {
+    background: #00F0FF;
+}
+
+QScrollBar::add-line:vertical, QScrollBar::sub-line:vertical {
+    height: 0;
+}

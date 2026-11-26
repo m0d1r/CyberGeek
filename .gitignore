@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+env/
+
+# PyInstaller
+build/
+dist/
+
+# IDE & Editors
+.vscode/
+.idea/
+*.swp
+.DS_Store
+
+# Локальные пользовательские данные (БД и загруженные обложки)
+data/
+cybergeek_data/
+*.db
+*.sqlite3
